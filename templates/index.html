@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Driver Drowsiness Detection</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚗 Driver Drowsiness Detection System</h1>
+
+        <div class="video-card">
+
+            <img id="video" src="/video" alt="Webcam Stream">
+
+        </div>
+
+        <div class="metrics">
+
+            <div class="card">
+                <h3>Status</h3>
+                <p id="status">Loading...</p>
+            </div>
+
+            <div class="card">
+                <h3>EAR</h3>
+                <p id="ear">0.00</p>
+            </div>
+
+            <div class="card">
+                <h3>MAR</h3>
+                <p id="mar">0.00</p>
+            </div>
+
+            <div class="card">
+                <h3>Sleepy Eyes</h3>
+                <p id="sleepy">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Score</h3>
+                <p id="score">0%</p>
+            </div>
+
+            <div class="card">
+                <h3>Pitch</h3>
+                <p id="pitch">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Yaw</h3>
+                <p id="yaw">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Closed Time</h3>
+                <p id="time">0</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
