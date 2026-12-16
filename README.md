@@ -259,12 +259,10 @@ docker run -p 8000:8000 driver-drowsiness
 
 # 👩‍💻 Author
 
-## **Nandhitha Sri Maraka**
+## **Kiran kumar Thenipalli**
 
-**Aspiring AI Engineer | Machine Learning & Computer Vision Enthusiast**
 
-- GitHub: https://github.com/Nan2006-ditha
-- LinkedIn: https://www.linkedin.com/in/nandhitha-maraka-905678293/
+-
 
 ---
 
