@@ -257,14 +257,18 @@ docker run -p 8000:8000 driver-drowsiness
 
 ---
 
-# 👩‍💻 Author
+Project Maintainer
 
-## **Kiran kumar Thenipalli**
+Kiran kumar Thenipalli
 
+GitHub: https://github.com/kiranthr
 
--
+Original Project Credit
 
----
+Original project by Nandhitha Sri Maraka.
+
+Original repository:
+https://github.com/Nan2006-ditha/Driver-Drowsiness-Detection
 
 <div align="center">
 
